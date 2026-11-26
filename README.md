@@ -1,6 +1,6 @@
 # Web Scraping With Playwright
 
-[![Oxylabs promo code](https://github.com/oxylabs/playwright-web-scraping/blob/main/10-playwright-web-scraping.png)](https://oxylabs.io/pages/gitoxy?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=playwright-web-scraping-github&transaction_id=102f49063ab94276ae8f116d224b67)
+[![Oxylabs promo code](https://github.com/oxylabs/playwright-web-scraping/blob/main/10-playwright-web-scraping.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=playwright-web-scraping&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -294,7 +294,7 @@ The output of both the Node.js and the Python code will be the same.
 
 ## Scraping Images
 
-Next, we will learn how to scrape images using Playwright. For this instance, we will be using the Oxylabs official website as an image source. If you visit the website: <https://oxylabs.io> you will notice there are many images, we will extract all these images and save them in our current directory. First, let’s explore how we can accomplish this using Node JS.
+Next, we will learn how to scrape images using Playwright. For this instance, we will be using the Oxylabs official website as an image source. If you visit the website: <https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=playwright-web-scraping&groupid=877> you will notice there are many images, we will extract all these images and save them in our current directory. First, let’s explore how we can accomplish this using Node JS.
 
 ### Node JS
 
@@ -317,7 +317,7 @@ const fs = require('fs')
    const browser = await playwright["chromium"].launch(launchOptions)
    const context = await browser.newContext()
    const page = await context.newPage()
-   await page.goto('https://oxylabs.io');
+   await page.goto('https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=playwright-web-scraping&groupid=877');
    const images = await page.$$eval('img', all_images => {
        const image_links = []
        all_images.forEach((image, index) => {
@@ -478,7 +478,7 @@ const playwright = require("playwright")
                       }
                })
    })
-   await page.goto('https://oxylabs.io');
+   await page.goto('https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=playwright-web-scraping&groupid=877');
    await browser.close()
 })
 ```
