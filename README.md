@@ -30,7 +30,7 @@
 
 This article discusses everything you need to know about news scraping, including the benefits and use cases of news scraping as well as how you can use Python to create an article scraper.
 
-For a detailed explanation, see our [blog post](https://oxy.yt/erHw).
+For a detailed explanation, see our [blog post](https://oxylabs.io/blog/playwright-web-scraping?utm_source=github&utm_medium=referral&utm_content=playwright-web-scraping&groupid=877).
 
 ## Support for proxies in Playwright
 
